@@ -128,3 +128,8 @@ This is the first native Settings integration milestone, not the complete Rt Set
 - [Tai Saver Core CI #46161412014](https://github.com/SilverCrow2323/vita-rtsettings-extended/actions/runs/46161412014) passed the host static-library build, full regression suite and AddressSanitizer/UndefinedBehaviorSanitizer; the official VitaSDK cross-build and artifact upload passed.
 - [Cockpit VPK #46161412036](https://github.com/SilverCrow2323/vita-rtsettings-extended/actions/runs/46161412036) passed the native Settings SUPRX/Cockpit build, VPK inspection, checksum generation and artifact upload.
 - These are build/host results. No physical PS Vita installation, native PAF rendering, plugin-chain coexistence or Tai Saver restore test is claimed.
+
+## Release readiness verification — 2026-11-28
+
+- Workflow evidence: https://github.com/SilverCrow2323/vita-rtsettings-extended/actions/runs/46180472512.
+- Host build, regression suite and sanitizers passed, and the VitaSDK static-framework cross-build passed. No VPK install, Settings app launch, taiHEN plugin activation or Tai Saver recovery on a physical Vita is claimed.
