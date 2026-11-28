@@ -122,3 +122,9 @@ The root XML is modified in memory only. Existing Sony XML files and unrelated t
 This is the first native Settings integration milestone, not the complete Rt Settings suite. Only the Rt Manager Status action is exposed in Sony Settings. Plugin Control Centre, conflict/dependency controls, Tai Saver operations, other feature pages, update/uninstall and repair of a different existing SUPRX are not yet exposed.
 
 **No physical PS Vita test is claimed.** The VPK and SUPRX are CI-built and inspected, but the menu placement, nested navigation, callback behavior, coexistence with the user's active plugin chain, config installation on the real filesystem and reboot behavior still require a controlled test on the target PS Vita 1000 OLED running 3.65 Ensō.
+
+## Evening verification — 2026-11-28
+
+- [Tai Saver Core CI #46161412014](https://github.com/SilverCrow2323/vita-rtsettings-extended/actions/runs/46161412014) passed the host static-library build, full regression suite and AddressSanitizer/UndefinedBehaviorSanitizer; the official VitaSDK cross-build and artifact upload passed.
+- [Cockpit VPK #46161412036](https://github.com/SilverCrow2323/vita-rtsettings-extended/actions/runs/46161412036) passed the native Settings SUPRX/Cockpit build, VPK inspection, checksum generation and artifact upload.
+- These are build/host results. No physical PS Vita installation, native PAF rendering, plugin-chain coexistence or Tai Saver restore test is claimed.
