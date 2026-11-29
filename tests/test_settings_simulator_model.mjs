@@ -46,3 +46,8 @@ assert.doesNotMatch(app, /\bfetch\s*\(/, "browser simulator must not make networ
 assert.doesNotMatch(app, /XMLHttpRequest|WebSocket/, "browser simulator must not open device/network channels");
 assert.match(css, /aspect-ratio:960\/544/);
 console.log("Settings simulator model, page coverage and disconnected-safety contract: PASS");
+
+const wallpaper = readFileSync("assets-psvita/psvita-settings.jpeg");
+assert.ok(wallpaper.byteLength > 1024, "PS Vita Settings wallpaper asset must be present");
+assert.match(css, /url\(['"]?\.\.\/assets-psvita\/psvita-settings\.jpeg['"]?\)/);
+assert.match(css, /\.wallpaper\{[^}]*pointer-events:none/s);
