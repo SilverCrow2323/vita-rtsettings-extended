@@ -15,6 +15,13 @@ Rt:Settings Extended brings additional, discoverable controls into the existing 
 | **Rt Components** | Individually versioned modules with manifests, compatibility information, dependencies and conflict metadata. |
 | **GitHub Pages simulator** | Browser-based interactive preview of the Sony Settings layout and the planned Rt settings hierarchy. |
 
+## Project documents
+
+- [Project definition](docs/PROJECT.md) — product scope, boundaries, targets and release acceptance.
+- [Roadmap](docs/ROADMAP.md) — staged native, Cockpit and simulator milestones.
+- [Native/web parity matrix](docs/NATIVE_WEB_PARITY_MATRIX.md) — what exists natively versus what is preview-only.
+- [Simulator architecture](docs/SETTINGS_SIMULATOR_ARCHITECTURE.md) — interaction and browser safety boundaries.
+
 ## Interactive PS Vita Settings simulator
 
 **[Open the PS Vita Settings Simulator](https://silvercrow2323.github.io/vita-rtsettings-extended/)**
