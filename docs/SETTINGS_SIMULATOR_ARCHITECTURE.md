@@ -31,3 +31,8 @@ The simulator currently references the wallpaper URL supplied in the project con
 
 ## GitHub Pages
 Publish the site/ directory as the Pages artifact from the default branch after integration. A feature-branch preview is not assumed to be live.
+
+
+## Reference wallpaper asset
+
+The simulator uses the tracked `assets-psvita/psvita-settings.jpeg` image as the screen's background layer. Keep it as a presentation-only asset: it must not be used to imply live device state or to establish compatibility. The host regression test checks that the asset exists and that the CSS references it.
